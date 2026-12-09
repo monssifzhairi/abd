@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2000" viewBox="0 0 1600 2000" role="img" aria-label="Hero portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#1a1816"/>
+      <stop offset="45%" stop-color="#11100f"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0.3" y1="0.2" x2="0.8" y2="0.9">
+      <stop offset="0%" stop-color="#B58A55" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#B58A55" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="vignette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#080808" stop-opacity="0.15"/>
+      <stop offset="35%" stop-color="#080808" stop-opacity="0.0"/>
+      <stop offset="70%" stop-color="#080808" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0.85"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="4" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.18 0" result="softNoise"/>
+      <feBlend in="SourceGraphic" in2="softNoise" mode="multiply"/>
+    </filter>
+    <pattern id="grid" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#F2F0EB" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="2000" fill="url(#bg)"/>
+  <rect width="1600" height="2000" fill="url(#grid)"/>
+  <ellipse cx="980" cy="720" rx="520" ry="620" fill="url(#glow)"/>
+  <!-- Editorial frame lines -->
+  <line x1="120" y1="120" x2="120" y2="260" stroke="#B58A55" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="120" y1="120" x2="260" y2="120" stroke="#B58A55" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="1480" y1="1880" x2="1480" y2="1740" stroke="#B58A55" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="1480" y1="1880" x2="1340" y2="1880" stroke="#B58A55" stroke-width="1" stroke-opacity="0.5"/>
+  <!-- Monogram -->
+  <text x="800" y="940" font-family="Georgia, 'Times New Roman', serif" font-size="280" fill="#F2F0EB" fill-opacity="0.06" text-anchor="middle" letter-spacing="10">AG</text>
+  <text x="800" y="940" font-family="Georgia, 'Times New Roman', serif" font-size="280" fill="none" stroke="#B58A55" stroke-opacity="0.18" stroke-width="1.2" text-anchor="middle" letter-spacing="10">AG</text>
+  <!-- Center rule -->
+  <line x1="800" y1="1040" x2="800" y2="1160" stroke="#B58A55" stroke-width="1" stroke-opacity="0.45"/>
+  <!-- Labels -->
+  <text x="800" y="1235" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#92918D" fill-opacity="0.85" text-anchor="middle" letter-spacing="14">HERO PORTRAIT</text>
+  <text x="800" y="1285" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#F2F0EB" fill-opacity="0.55" text-anchor="middle" letter-spacing="4">Replace with an authorized coach photograph</text>
+  <text x="800" y="1335" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#92918D" fill-opacity="0.6" text-anchor="middle" letter-spacing="8">SOURCE: INSTAGRAM @COACH.ABD_EL_GHAFOUR</text>
+  <!-- Bottom caption -->
+  <text x="120" y="1860" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#92918D" fill-opacity="0.55" letter-spacing="8">ABD EL GHAFOUR / HERO / 01</text>
+  <rect width="1600" height="2000" fill="url(#vignette)"/>
+  <!-- grain overlay -->
+  <rect width="1600" height="2000" fill="#808080" opacity="0.035" filter="url(#grain)"/>
+</svg>
